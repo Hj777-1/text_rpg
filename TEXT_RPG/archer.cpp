@@ -1,10 +1,10 @@
-#include "archer.h"
+ï»¿#include "archer.h"
 
 
 string archer::getJobName() {
-    return "±Ã¼ö";
+    return "ê¶ìˆ˜";
 }
 
 void archer::attack() {
-    cout << name << "ÀÌ(°¡) È­»ìÀ» ½õ´Ï´Ù!" << endl;
+    cout << name << "ì´(ê°€) í™”ì‚´ì„ ì©ë‹ˆë‹¤!" << endl;
 }

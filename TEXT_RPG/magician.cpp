@@ -1,10 +1,10 @@
-#include "magician.h"
+ï»¿#include "magician.h"
 
 
 string magician::getJobName() {
-    return "¸¶¹ý»ç";
+    return "ë§ˆë²•ì‚¬";
 }
 
 void magician::attack() {
-    cout << name << "ÀÌ(°¡) ÁöÆÎÀÌ¸¦ ÈÖµÎ¸£ÀÚ ½Åºñ·Î¿î ºûÀÌ ¼Ú¾Æ³³´Ï´Ù!" << endl;
+    cout << name << "ì´(ê°€) ì§€íŒ¡ì´ë¥¼ íœ˜ë‘ë¥´ìž ì‹ ë¹„ë¡œìš´ ë¹›ì´ ì†Ÿì•„ë‚©ë‹ˆë‹¤!" << endl;
 }

@@ -1,4 +1,4 @@
-#pragma once
+ï»¿#pragma once
 #include <iostream>
 #include <string>
 #include <vector>
@@ -12,7 +12,7 @@ struct Item {
 	int count;
 
 	void PrintInfo() const {
-		cout << name << " ( " << price << " G ) " << count << "°³" << endl;
+		cout << name << " ( " << price << " G ) " << count << "ê°œ" << endl;
 	}
 };
 

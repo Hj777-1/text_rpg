@@ -1,4 +1,4 @@
-#pragma once
+ï»¿#pragma once
 #include <iostream>
 #include <string>
 #include "player.h"
@@ -48,18 +48,18 @@ public:
 	void printmonsterStatus() {
 		cout << endl;
 		cout << "--------------------------------------------" << endl;
-		cout << "       " << name << "ÀÌ(°¡) ³ªÅ¸³µ´Ù!" << endl;
+		cout << "       " << name << "ì´(ê°€) ë‚˜íƒ€ë‚¬ë‹¤!" << endl;
 		cout << "--------------------------------------------" << endl;
 
 		cout << "     " << "     ----- " << endl;
 		cout << "     " << "  .'         '." << endl;
-		cout << "     " << " |   ¡Ü   ¡Ü     |  " << endl;
+		cout << "     " << " |   â—   â—     |  " << endl;
 		cout << "     " << "|       _       |" << endl;
 		cout << "     " << " '.           .'" << endl;
 		cout << "     " << "   '---------'" << endl;
 
 		cout << endl;
-		cout << "  HP: " << hp << "  |   °ø°Ý·Â: " << power << "  |   ¹æ¾î·Â: " << defence << endl << endl;
+		cout << "  HP: " << hp << "  |   ê³µê²©ë ¥: " << power << "  |   ë°©ì–´ë ¥: " << defence << endl << endl;
 	}
 };
 
@@ -68,7 +68,7 @@ class slime : public monster {
 
 public:
 
-	slime() : monster("½½¶óÀÓ", "Á©¸®", 150, 70, 50, 30) {}
+	slime() : monster("ìŠ¬ë¼ìž„", "ì ¤ë¦¬", 150, 70, 50, 30) {}
 
 	void attack(player* Player) override;
 

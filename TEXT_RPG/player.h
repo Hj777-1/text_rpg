@@ -1,4 +1,4 @@
-#pragma once
+ï»¿#pragma once
 #include <iostream>
 #include <string>
 
@@ -54,8 +54,8 @@ public:
 		cout << endl;
 		cout << endl << " < ---------------------------- >" << endl;
 		cout << endl;
-		cout << "´Ð³×ÀÓ: " << name << "  |   Á÷¾÷: " << getJobName() << endl;
-		cout << "HP: " << hp << "  |   MP: " << mp << "  |   °ø°Ý·Â: " << power << "  |   ¹æ¾î·Â: " << defence << endl;
+		cout << "ë‹‰ë„¤ìž„: " << name << "  |   ì§ì—…: " << getJobName() << endl;
+		cout << "HP: " << hp << "  |   MP: " << mp << "  |   ê³µê²©ë ¥: " << power << "  |   ë°©ì–´ë ¥: " << defence << endl;
 
 	}
 

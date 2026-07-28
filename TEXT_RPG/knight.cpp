@@ -1,10 +1,10 @@
-#include "knight.h"
+ï»¿#include "knight.h"
 
 
 string knight::getJobName() {
-    return "±â»ç";
+    return "ê¸°ì‚¬";
 }
 
 void knight::attack() {
-    cout << name << "ÀÌ(°¡) °ËÀ» ÈÖµÎ¸¨´Ï´Ù!" << endl;
+    cout << name << "ì´(ê°€) ê²€ì„ íœ˜ë‘ë¦…ë‹ˆë‹¤!" << endl;
 }

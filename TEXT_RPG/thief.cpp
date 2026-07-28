@@ -1,10 +1,10 @@
-#include "thief.h"
+ï»¿#include "thief.h"
 
 
 string thief::getJobName() {
-    return "µµÀû";
+    return "ë„ì ";
 }
 
 void thief::attack() {
-    cout << name << "µµÀû °ø°İ ¹®±¸" << endl;
+    cout << name << "ì´(ê°€) ë‹¨ê²€ì„ íœ˜ë‘ë¦…ë‹ˆë‹¤." << endl;
 }

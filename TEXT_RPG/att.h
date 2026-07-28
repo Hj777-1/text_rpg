@@ -1,4 +1,4 @@
-#pragma once
+ï»¿#pragma once
 #include <iostream>
 #include <string>
 #include "player.h"
@@ -12,7 +12,7 @@ using namespace std;
 
 void monsterAtt(monster* Att, player* Def) {
 	int damage = Att->getpower() - Def->getdefence();
-	if (damage <= 0) damage = 1; // µ¥¹ÌÁö°¡ 0 ÀÌÇÏÀÏ ¶§ 1·Î °íÁ¤
+	if (damage <= 0) damage = 1; // ë°ë¯¸ì§€ê°€ 0 ì´í•˜ì¼ ë•Œ 1ë¡œ ê³ ì •
 
 
 	Att->attack(Def);
@@ -23,22 +23,22 @@ void monsterAtt(monster* Att, player* Def) {
 
 	if (newhp <= 0) {
 
-		cout << Def->getname() << "Àº(´Â) ¾ÈÅ¸±î¿î Á×À½À» ¸ÂÀÌÇÏ¿´´Ù..." << endl << endl;
+		cout << Def->getname() << "ì€(ëŠ”) ì•ˆíƒ€ê¹Œìš´ ì£½ìŒì„ ë§žì´í•˜ì˜€ë‹¤..." << endl << endl;
 
 		cin.get();
 
 		system("cls");
 	}
 	else {
-		cout << endl << Def->getname() << "Àº(´Â) °ø°ÝÀ» ¹öÅß³»°í »ì¾Æ³²¾Ò´Ù!" << endl;
-		cout << "¹ÞÀº ÇÇÇØ: " << damage << " | ³²Àº HP: " << Def->gethp() << endl << endl;
+		cout << endl << Def->getname() << "ì€(ëŠ”) ê³µê²©ì„ ë²„í…¨ë‚´ê³  ì‚´ì•„ë‚¨ì•˜ë‹¤!" << endl;
+		cout << "ë°›ì€ í”¼í•´: " << damage << " | ë‚¨ì€ HP: " << Def->gethp() << endl << endl;
 	}
 }
 
 
 void playerAtt(player* Att, monster* Def, vector<Item>& inventory) {
 	int damage = Att->getpower() - Def->getdefence();
-	if (damage <= 0) damage = 1; // µ¥¹ÌÁö°¡ 0 ÀÌÇÏÀÏ ¶§ 1·Î °íÁ¤
+	if (damage <= 0) damage = 1; // ë°ë¯¸ì§€ê°€ 0 ì´í•˜ì¼ ë•Œ 1ë¡œ ê³ ì •
 
 
 	Att->attack();
@@ -51,16 +51,16 @@ void playerAtt(player* Att, monster* Def, vector<Item>& inventory) {
 
 
 		cout << endl;
-		cout << endl << Def->getname() << "¸¦ ÇØÄ¡¿ü´Ù!" << endl;
+		cout << endl << Def->getname() << "ë¥¼ í•´ì¹˜ì› ë‹¤!" << endl;
 		cout << endl;
-		cout << "+  ~ ~   ¡Ú ¡Ú ¡Ú    ~ ~  + " << endl;
-		cout << "      ÀüÅõ ½Â¸®!" << endl;
+		cout << "+  ~ ~   â˜… â˜… â˜…    ~ ~  + " << endl;
+		cout << "      ì „íˆ¬ ìŠ¹ë¦¬!" << endl;
 		cout << "+  ~ ~   - - -    ~ ~  + " << endl;
 
 		Item droppedItem = { Def->getdropItemName(), Def->getdropItemPrice(), 1 };
 		
 		addItem(inventory, droppedItem);
-		cout << endl << "  -> " << Def->getname() << "ÀÇ " << Def->getdropItemName() << " È¹µæ!" << endl;
+		cout << endl << "  -> " << Def->getname() << "ì˜ " << Def->getdropItemName() << " íšë“!" << endl;
 
 
 		cin.get();
@@ -68,7 +68,7 @@ void playerAtt(player* Att, monster* Def, vector<Item>& inventory) {
 		system("cls");
 	}
 	else {
-		cout << endl << Def->getname() << "¿¡°Ô " << damage << "ÀÇ ÇÇÇØ¸¦ ÁÖ¾ú´Ù!" << endl;
-		cout << Def->getname() << "ÀÇ ³²Àº HP: " << Def->gethp() << endl << endl;
+		cout << endl << Def->getname() << "ì—ê²Œ " << damage << "ì˜ í”¼í•´ë¥¼ ì£¼ì—ˆë‹¤!" << endl;
+		cout << Def->getname() << "ì˜ ë‚¨ì€ HP: " << Def->gethp() << endl << endl;
 	}
 }

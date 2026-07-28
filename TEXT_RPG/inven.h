@@ -1,4 +1,4 @@
-#pragma once
+ï»¿#pragma once
 #include <iostream>
 #include <string>
 #include <vector>
@@ -16,11 +16,11 @@ void showInven(const vector<Item>& inventory) {
 
     cout << endl;
     cout << endl;
-    cout << "* ~~~~~~~ ÀÎº¥Åä¸® ~~~~~~~ *" << endl;
+    cout << "* ~~~~~~~ ì¸ë²¤í† ë¦¬ ~~~~~~~ *" << endl;
     cout << endl;
 
     if (inventory.empty()) {
-        cout << "¾ÆÀÌÅÛÀÌ Á¸ÀçÇÏÁö ¾Ê½À´Ï´Ù." << endl;
+        cout << "ì•„ì´í…œì´ ì¡´ìž¬í•˜ì§€ ì•ŠìŠµë‹ˆë‹¤." << endl;
     }
     else {
         int index = 1;
@@ -41,12 +41,12 @@ void showInven(const vector<Item>& inventory) {
 
 bool addItem(vector<Item>& inventory, const Item& droppedItem) {
     if (inventory.size() >= max_Inven) {
-        cout << endl << "* ÀÎº¥Åä¸®°¡ °¡µæ Â÷¼­ ¾ÆÀÌÅÛÀ» ´õ ³ÖÀ» ¼ö ¾ø½À´Ï´Ù! (ÃÖ´ë " << max_Inven << "°³)" << endl;
+        cout << endl << "* ì¸ë²¤í† ë¦¬ê°€ ê°€ë“ ì°¨ì„œ ì•„ì´í…œì„ ë” ë„£ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤! (ìµœëŒ€ " << max_Inven << "ê°œ)" << endl;
         return false;
     }
 
     inventory.push_back(droppedItem);
 
-    cout << endl << "* ¾ÆÀÌÅÛÀ» È¹µæÇÏ¿´½À´Ï´Ù! (" << inventory.size() << " / " << max_Inven << ")" << endl;
+    cout << endl << "* ì•„ì´í…œì„ íšë“í•˜ì˜€ìŠµë‹ˆë‹¤! (" << inventory.size() << " / " << max_Inven << ")" << endl;
     return true;
 }

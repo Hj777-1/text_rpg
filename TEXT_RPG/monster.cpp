@@ -1,9 +1,9 @@
-#include "monster.h"
+ï»¿#include "monster.h"
 #include "player.h"
 
 
 void slime::attack(player* Player) {
-    cout << endl << name << "ÀÌ(°¡) ´ç½Å¿¡°Ô ¸öÅë ¹ÚÄ¡±â¸¦ ÇÕ´Ï´Ù." << endl;
+    cout << endl << name << "ì´(ê°€) ë‹¹ì‹ ì—ê²Œ ëª¸í†µ ë°•ì¹˜ê¸°ë¥¼ í•©ë‹ˆë‹¤." << endl;
 
     cin.get();
 }
